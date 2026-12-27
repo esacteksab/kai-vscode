@@ -24,3 +24,13 @@ updates:
       timezone: "America/Chicago"
     cooldown:
       default-days: 7
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "friday"
+      time: "18:00"
+      timezone: "America/Chicago"
+    cooldown:
+      default-days: 7
