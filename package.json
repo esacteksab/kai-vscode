@@ -63,9 +63,13 @@
     "validate:themes": "node scripts/validate-themes.js"
   },
   "devDependencies": {
-    "@vscode/vsce": "^4.1.0",
-    "prettier": "^3.9.10",
+    "@vscode/vsce": "^4.1.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-pkg": "^0.22.0"
+  },
+  "overrides": {
+    "@azure/msal-node": "^7.1.0",
+    "minimatch": "^11.0.7"
   },
   "allowScripts": {
     "@vscode/vsce-sign@2.1.1": true
